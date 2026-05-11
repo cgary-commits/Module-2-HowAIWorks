@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 3 — AI, Generative AI &amp; The Tools | AI Literacy for Educators</title>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="nav-brand" href="../index.html">AI Literacy <span>for Educators</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="module1.html">M1</a></li>
+    <li><a href="module2.html">M2</a></li>
+    <li><a href="module3.html" class="active">M3</a></li>
+    <li><a href="module4.html">M4</a></li>
+    <li><a href="module5.html">M5</a></li>
+    <li><a href="module6.html">M6</a></li>
+    <li><a href="module7.html">M7</a></li>
+    <li><a href="../quiz.html" class="quiz-link">Final Quiz</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="header-inner">
+    <p class="eyebrow">Module 3 of 7</p>
+    <h1>AI, Generative AI,<br/><em>&amp; The Tools</em></h1>
+    <p class="subtitle">The technology and the products built on it are not the same thing — understanding the difference changes how educators think about everything from ChatGPT to Copilot.</p>
+  </div>
+</div>
+
+<main>
+
+  <div class="card anim-in">
+    <p class="section-label">Core concept</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">Think of these as three different levels. <strong>AI</strong> is the big umbrella term for any technology that mimics human intelligence. <strong>Generative AI</strong> is a specific type of AI that can create new content — writing, images, audio, even video. <strong>ChatGPT, Grammarly, and Microsoft Copilot</strong> are tools — products built on top of generative AI, each designed for a different purpose.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">Generative AI is the electricity. ChatGPT and Grammarly are the appliances plugged into it.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">This pattern has happened before: the <strong>combustion engine</strong> was the technology; cars, boats, and generators were the tools. The <strong>internet</strong> was the technology; Google, email, and social media were the tools. <strong>Electricity</strong> was the technology; the light bulb, refrigerator, and radio were the tools.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;">It's also worth knowing the word <strong>multimodal</strong> — AI that can work with more than just text, including photos, voice recordings, and documents. Many tools today are multimodal, which means students have more ways to use them than most educators realise.</p>
+  </div>
+
+  <div class="card">
+    <p class="section-label">True or false?</p>
+
+    <div class="tf-question" style="margin-bottom:28px;">
+      <p class="tf-statement">ChatGPT, Grammarly, and Microsoft Copilot are all examples of generative AI tools — meaning they are products built on top of generative AI technology.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf3a', 'Correct. These are distinct products with different interfaces and purposes, but they all draw on generative AI as their underlying technology — just as different appliances all draw on electricity.', '')">True</button>
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf3a', '', 'This is actually true. ChatGPT, Grammarly, and Copilot are all products — tools — built on generative AI technology. The technology is the foundation; the tools are what gets built on it.')">False</button>
+      </div>
+      <div class="feedback" id="tf3a"></div>
+    </div>
+
+    <div class="tf-question">
+      <p class="tf-statement">Generative AI is a new term that simply means the same thing as "AI" — there is no real difference between them.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf3b', '', 'This is false. AI is a broad umbrella term covering many types of systems. Generative AI is a specific subset focused on creating new content — text, images, audio, and so on.')">True</button>
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf3b', 'Correct. Generative AI is a specific type of AI — it is the subset focused on creating new content. Not all AI is generative; for example, a chess-playing program or a spam filter is AI but not generative AI.', '')">False</button>
+      </div>
+      <div class="feedback" id="tf3b"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Multiple choice</p>
+    <div class="mcq-question">
+      <p style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:22px;">A colleague says: "I don't use AI — I just use ChatGPT." What is the most accurate response?</p>
+      <div class="options">
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq3', '', 'ChatGPT is in fact an AI tool — specifically one built on generative AI. Saying you use ChatGPT but not AI is like saying you use a lamp but not electricity.')">
+          <span class="option-letter">A</span>
+          <span class="option-text">They are correct — ChatGPT is not really AI in the technical sense.</span>
+        </button>
+        <button class="option" data-correct="true" onclick="handleMCQ(this, true, 'mcq3', 'Exactly right. ChatGPT is a tool built on generative AI technology — which is itself a type of AI. Using ChatGPT means using AI. The distinction between the technology and the product matters for understanding the bigger picture.', '')">
+          <span class="option-letter">B</span>
+          <span class="option-text">ChatGPT is an AI tool — using it means using AI. The technology and the product are not the same thing, but one is built on the other.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq3', '', 'ChatGPT and traditional AI are connected — ChatGPT is a product built on AI technology. The relationship is about layers, not competition.')">
+          <span class="option-letter">C</span>
+          <span class="option-text">ChatGPT is completely separate from traditional AI — it is a new technology in its own category.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq3', '', 'ChatGPT is indeed a form of AI. Understanding this matters because it helps educators see that AI isn\'t one thing — it\'s a whole landscape of products built on shared foundations.')">
+          <span class="option-letter">D</span>
+          <span class="option-text">Only computer scientists need to know whether ChatGPT is AI — for everyday use it doesn't matter.</span>
+        </button>
+      </div>
+      <div class="feedback" id="mcq3"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Classroom activity</p>
+    <div class="activity-box">
+      <h3><span class="icon">💡</span> Technology vs. Tool — A Historical Parallel</h3>
+      <p><strong>Time:</strong> 25 minutes &nbsp;|&nbsp; <strong>Level:</strong> Secondary and above</p>
+      <p>Divide students into three groups. Assign each group one historical technology:</p>
+      <ul>
+        <li>The combustion engine</li>
+        <li>The internet</li>
+        <li>Electricity</li>
+      </ul>
+      <p>Each group lists as many <em>tools</em> or products built on their technology as they can in 5 minutes — then presents to the class. Discuss: did anyone confuse the technology with one of the tools? Which tool became so famous that people forgot the technology underneath it?</p>
+      <p>Close by mapping this onto generative AI: what is the technology, what are the tools, and what new tools might still be coming? This builds the mental model educators need to stop thinking product-by-product and start seeing the bigger shift.</p>
+    </div>
+  </div>
+
+  <div class="module-nav">
+    <a href="module2.html" class="btn btn-outline">← Module 2</a>
+    <a href="module4.html" class="btn">Module 4: Limits of AI →</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>AI Literacy for Educators &nbsp;·&nbsp; Module 3 of 7 &nbsp;·&nbsp; <a href="https://github.com">View on GitHub</a></p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 4 — Limits of AI | AI Literacy for Educators</title>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="nav-brand" href="../index.html">AI Literacy <span>for Educators</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="module1.html">M1</a></li>
+    <li><a href="module2.html">M2</a></li>
+    <li><a href="module3.html">M3</a></li>
+    <li><a href="module4.html" class="active">M4</a></li>
+    <li><a href="module5.html">M5</a></li>
+    <li><a href="module6.html">M6</a></li>
+    <li><a href="module7.html">M7</a></li>
+    <li><a href="../quiz.html" class="quiz-link">Final Quiz</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="header-inner">
+    <p class="eyebrow">Module 4 of 7</p>
+    <h1>The Limits<br/><em>of AI</em></h1>
+    <p class="subtitle">Knowledge cutoffs, tokens, and context windows — three practical limits every educator should understand before putting AI in front of students.</p>
+  </div>
+</div>
+
+<main>
+
+  <div class="card anim-in">
+    <p class="section-label">Core concept</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">Three limits come up most often in practice.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">First, the <strong>knowledge cutoff</strong> — AI only knows what it studied before training ended. Ask it about something recent and it may not know, or it may confidently make something up. Think of a colleague who went off the grid for a year and just returned — smart and capable, but genuinely out of the loop.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">Second, AI works by breaking text into small pieces called <strong>tokens</strong> — roughly one word or part of a word at a time. This explains some quirks you might notice, like AI losing track of details in very long conversations.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;">Third, AI has a <strong>context window</strong> — a limit on how much it can hold in working memory at once. This includes everything in the session: your questions, what you've pasted in, and the AI's responses. Think of a whiteboard with limited space. Once it fills up, older content gets erased. For educators, this means long or complex sessions can become inconsistent — the AI may seem to "forget" earlier instructions.</p>
+  </div>
+
+  <div class="card">
+    <p class="section-label">True or false?</p>
+
+    <div class="tf-question" style="margin-bottom:28px;">
+      <p class="tf-statement">If you paste a very long document into an AI chat and the AI later seems to ignore instructions you gave at the start, it may be because the context window has filled up and pushed earlier content out.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf4a', 'Correct. The context window is like a whiteboard — once full, older content gets erased to make room for new content. Long sessions can cause the AI to lose track of early instructions.', '')">True</button>
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf4a', '', 'This is actually true. The context window is a fixed working memory — when it fills up, earlier content is dropped. This is a known practical limitation for educators using AI with long documents.')">False</button>
+      </div>
+      <div class="feedback" id="tf4a"></div>
+    </div>
+
+    <div class="tf-question">
+      <p class="tf-statement">A token in AI always corresponds exactly to one full word.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf4b', '', 'This is false. A token is roughly a word or word-fragment — not always a full word. Longer or unusual words may be split into multiple tokens.')">True</button>
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf4b', 'Correct. Tokens are roughly word-sized chunks of text, but they are not always whole words. Longer or unusual words are often split into multiple tokens. This is just how the model processes language.', '')">False</button>
+      </div>
+      <div class="feedback" id="tf4b"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Multiple choice</p>
+    <div class="mcq-question">
+      <p style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:22px;">An educator gives an AI a very detailed lesson plan at the start of a session, then asks follow-up questions for 45 minutes. Near the end, the AI gives a response that contradicts the original plan. What is the most likely cause?</p>
+      <div class="options">
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq4', '', 'AI does not intentionally change its mind. The more likely explanation is a technical one: the context window filling up and dropping earlier content.')">
+          <span class="option-letter">A</span>
+          <span class="option-text">The AI changed its mind about the lesson plan based on the follow-up questions.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq4', '', 'The knowledge cutoff relates to events after training ended — not to within-session memory. The issue here is the context window.')">
+          <span class="option-letter">B</span>
+          <span class="option-text">The AI's knowledge cutoff means it can't remember anything from earlier in the session.</span>
+        </button>
+        <button class="option" data-correct="true" onclick="handleMCQ(this, true, 'mcq4', 'This is the context window at work. After a long session, the original lesson plan may have been pushed out of the AI\'s working memory to make room for the ongoing conversation. Starting a new session and re-pasting key context is a practical workaround.', '')">
+          <span class="option-letter">C</span>
+          <span class="option-text">The context window filled up during the long session, pushing the original lesson plan out of the AI's working memory.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq4', '', 'Token limits relate to processing, but the specific issue of forgetting earlier context in a session is best explained by the context window limit.')">
+          <span class="option-letter">D</span>
+          <span class="option-text">The AI ran out of tokens and had to start processing from scratch.</span>
+        </button>
+      </div>
+      <div class="feedback" id="mcq4"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Classroom activity</p>
+    <div class="activity-box">
+      <h3><span class="icon">🗒️</span> The Whiteboard Memory Test</h3>
+      <p><strong>Time:</strong> 20 minutes &nbsp;|&nbsp; <strong>Level:</strong> Any age</p>
+      <p>Give a student a small whiteboard (or a sheet of paper). Tell them to write down everything they hear as you read a list of 30 items aloud — but the whiteboard can only hold 10 items at a time. When it fills up, they must erase something to write the next item.</p>
+      <ul>
+        <li>What did they keep? What did they erase first?</li>
+        <li>If you asked them about item number 2 at the end, would they still know it?</li>
+        <li>How would they feel if they were a doctor trying to remember a patient's full history?</li>
+      </ul>
+      <p>Debrief by explaining this is essentially how a context window works. Connect it to why educators should re-provide key context at the start of new sessions, and why very long AI sessions can become unreliable.</p>
+    </div>
+  </div>
+
+  <div class="module-nav">
+    <a href="module3.html" class="btn btn-outline">← Module 3</a>
+    <a href="module5.html" class="btn">Module 5: Does AI Understand? →</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>AI Literacy for Educators &nbsp;·&nbsp; Module 4 of 7 &nbsp;·&nbsp; <a href="https://github.com">View on GitHub</a></p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

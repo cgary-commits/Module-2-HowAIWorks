@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 5 — Does AI Understand? | AI Literacy for Educators</title>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="nav-brand" href="../index.html">AI Literacy <span>for Educators</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="module1.html">M1</a></li>
+    <li><a href="module2.html">M2</a></li>
+    <li><a href="module3.html">M3</a></li>
+    <li><a href="module4.html">M4</a></li>
+    <li><a href="module5.html" class="active">M5</a></li>
+    <li><a href="module6.html">M6</a></li>
+    <li><a href="module7.html">M7</a></li>
+    <li><a href="../quiz.html" class="quiz-link">Final Quiz</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="header-inner">
+    <p class="eyebrow">Module 5 of 7</p>
+    <h1>Does AI Actually<br/><em>Understand?</em></h1>
+    <p class="subtitle">Pattern-matching, hallucinations, and why a confident answer is not the same as a correct one.</p>
+  </div>
+</div>
+
+<main>
+
+  <div class="card anim-in">
+    <p class="section-label">Core concept</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">Not the way people do. AI is an extraordinarily sophisticated <strong>pattern-matcher</strong> — it has processed so much human language that it can produce responses that sound thoughtful, accurate, and even empathetic. But there is no comprehension behind it. It doesn't know things are true — it generates responses that statistically fit the pattern of what a good answer looks like.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">This is why AI <strong>hallucinations</strong> happen — where the tool produces a confident, well-written response that is simply wrong. It isn't lying. It genuinely cannot tell the difference between what it knows and what it's just pattern-matching toward.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;">For educators, this means AI output always needs a human check — especially for anything factual, historical, or high-stakes.</p>
+  </div>
+
+  <div class="card">
+    <p class="section-label">True or false?</p>
+
+    <div class="tf-question" style="margin-bottom:28px;">
+      <p class="tf-statement">When AI produces a confident, detailed, well-written answer, it means the information has been verified and is reliable.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf5a', '', 'This is false — and it\'s one of the most important things educators need to understand. AI\'s confidence is a product of its pattern-matching, not a signal of accuracy. A confident answer can still be completely wrong.')">True</button>
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf5a', 'Correct. Confidence in AI output is not a reliability signal. AI generates responses that statistically resemble a correct answer — it has no mechanism to verify truth. This is why human fact-checking is always necessary.', '')">False</button>
+      </div>
+      <div class="feedback" id="tf5a"></div>
+    </div>
+
+    <div class="tf-question">
+      <p class="tf-statement">An AI "hallucination" means the AI has been deliberately programmed to sometimes give false information.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf5b', '', 'This is false. Hallucinations are not deliberate. They are a structural feature of how AI works — it generates plausible-sounding responses without any ability to verify whether they are true or not.')">True</button>
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf5b', 'Correct. Hallucinations are not intentional. They happen because AI generates statistically plausible text without any internal fact-checking mechanism. It\'s a limitation of the technology, not a deliberate design choice.', '')">False</button>
+      </div>
+      <div class="feedback" id="tf5b"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Multiple choice</p>
+    <div class="mcq-question">
+      <p style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:22px;">A student uses AI to research a historical figure and receives a detailed biography — including dates, quotes, and achievements. Some of these facts turn out to be invented. Why did this happen?</p>
+      <div class="options">
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq5', '', 'The student\'s question is not the cause here. AI can produce invented details even in response to perfectly clear, well-phrased questions.')">
+          <span class="option-letter">A</span>
+          <span class="option-text">The student asked the question in a confusing way that led the AI to invent details.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq5', '', 'The AI tool used here doesn\'t need to be connected to the internet to generate plausible-sounding content — hallucinations happen regardless of connectivity.')">
+          <span class="option-letter">B</span>
+          <span class="option-text">The AI tool wasn't connected to the internet and couldn't find real information.</span>
+        </button>
+        <button class="option" data-correct="true" onclick="handleMCQ(this, true, 'mcq5', 'This is a hallucination. AI generates text that fits the pattern of a correct-sounding biography — dates, quotes, achievements — without any mechanism to verify whether those details are real. The output looked authoritative but was partly fabricated.', '')">
+          <span class="option-letter">C</span>
+          <span class="option-text">AI generates text that fits the pattern of a correct answer without verifying the facts — producing confident but invented details, known as hallucinations.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq5', '', 'Hallucinations are not a paid feature issue — they are a fundamental characteristic of how language models work, regardless of subscription tier.')">
+          <span class="option-letter">D</span>
+          <span class="option-text">The free version of the AI tool is less accurate — a paid subscription would have given correct information.</span>
+        </button>
+      </div>
+      <div class="feedback" id="mcq5"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Classroom activity</p>
+    <div class="activity-box">
+      <h3><span class="icon">🔍</span> Spot the Hallucination</h3>
+      <p><strong>Time:</strong> 30 minutes &nbsp;|&nbsp; <strong>Level:</strong> Secondary and above</p>
+      <p>Ask students to use an AI tool to generate a short biography of a well-known historical figure — then fact-check every claim against a reliable source (encyclopaedia, library database, etc.).</p>
+      <ul>
+        <li>How many facts were accurate?</li>
+        <li>How many were plausible but wrong?</li>
+        <li>Were any completely invented?</li>
+        <li>Did the AI express any uncertainty about its answers?</li>
+      </ul>
+      <p>Discuss: if AI can hallucinate convincingly about someone famous, what might it do with obscure topics where students have no prior knowledge to compare against? This builds critical habits — always verify AI output against an independent source before using it in schoolwork.</p>
+    </div>
+  </div>
+
+  <div class="module-nav">
+    <a href="module4.html" class="btn btn-outline">← Module 4</a>
+    <a href="module6.html" class="btn">Module 6: The Jagged Frontier →</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>AI Literacy for Educators &nbsp;·&nbsp; Module 5 of 7 &nbsp;·&nbsp; <a href="https://github.com">View on GitHub</a></p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

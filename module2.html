@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 2 — Training Data | AI Literacy for Educators</title>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="nav-brand" href="../index.html">AI Literacy <span>for Educators</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="module1.html">M1</a></li>
+    <li><a href="module2.html" class="active">M2</a></li>
+    <li><a href="module3.html">M3</a></li>
+    <li><a href="module4.html">M4</a></li>
+    <li><a href="module5.html">M5</a></li>
+    <li><a href="module6.html">M6</a></li>
+    <li><a href="module7.html">M7</a></li>
+    <li><a href="../quiz.html" class="quiz-link">Final Quiz</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="header-inner">
+    <p class="eyebrow">Module 2 of 7</p>
+    <h1>Training Data —<br/><em>Why It Matters</em></h1>
+    <p class="subtitle">What AI learns from shapes everything it produces. Biased input leads to biased output — and the cutoff date means it stops learning at a point in time.</p>
+  </div>
+</div>
+
+<main>
+
+  <div class="card anim-in">
+    <p class="section-label">Core concept</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;"><strong>Training data</strong> is the massive collection of text, images, videos, and other content that an AI studied before you ever used it. Think of it like everything an AI "read" before graduating.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">This matters for two big reasons. First, if that material was biased, outdated, or incomplete, the AI's responses will reflect that — educators often hear this described as <strong>"garbage in, garbage out."</strong></p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;">Second, that studying stopped at a specific point in time — called the <strong>knowledge cutoff</strong>. The AI knows nothing about anything that happened after training ended. It graduated and stopped reading the news.</p>
+  </div>
+
+  <div class="card">
+    <p class="section-label">True or false?</p>
+
+    <div class="tf-question" style="margin-bottom:28px;">
+      <p class="tf-statement">If an AI was trained mostly on text written by one cultural group, it may give less accurate or relevant answers for other groups.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf2a', 'Correct. Training data shapes what an AI "knows" — if that data overrepresents certain voices and perspectives, the model reflects that imbalance in its responses.', '')">True</button>
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf2a', '', 'This is actually true. AI only knows what it was trained on — so gaps and imbalances in that data show up directly in its outputs.')">False</button>
+      </div>
+      <div class="feedback" id="tf2a"></div>
+    </div>
+
+    <div class="tf-question">
+      <p class="tf-statement">An AI's knowledge cutoff means it can still learn and update itself from conversations you have with it.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf2b', '', 'This is false. Most AI models do not update their training from individual conversations. The knowledge cutoff is fixed — what was learned during training is what the model knows.')">True</button>
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf2b', 'Correct. Most AI models have a fixed training cutoff and do not learn from conversations in real time. Each session starts fresh from the same trained model.', '')">False</button>
+      </div>
+      <div class="feedback" id="tf2b"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Multiple choice</p>
+    <div class="mcq-question">
+      <p style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:22px;">A student uses an AI tool to research a recent news event from last month, and the AI gives a confident but completely outdated answer. What is the most likely explanation?</p>
+      <div class="options">
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq2', '', 'Hallucination refers to AI making things up — this scenario is more specifically about a knowledge cutoff, where the AI genuinely has no training data about recent events.')">
+          <span class="option-letter">A</span>
+          <span class="option-text">The AI is hallucinating — making up information it doesn't have.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq2', '', 'Internet connection issues would cause an error, not a confident outdated answer. The AI\'s confident response suggests it simply doesn\'t know about more recent events.')">
+          <span class="option-letter">B</span>
+          <span class="option-text">The AI's internet connection was interrupted so it used old data.</span>
+        </button>
+        <button class="option" data-correct="true" onclick="handleMCQ(this, true, 'mcq2', 'This is the knowledge cutoff at work. The AI was trained on data up to a certain date — anything after that is simply unknown to it, so it responds based on what it last "read."', '')">
+          <span class="option-letter">C</span>
+          <span class="option-text">The AI's training data has a cutoff date — it has no knowledge of events after that point and responds based on what it last learned.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq2', '', 'The student\'s phrasing is unlikely to be the cause here. The knowledge cutoff is a structural limitation of how the AI was trained, not a language problem.')">
+          <span class="option-letter">D</span>
+          <span class="option-text">The student phrased the question poorly, confusing the AI.</span>
+        </button>
+      </div>
+      <div class="feedback" id="mcq2"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Classroom activity</p>
+    <div class="activity-box">
+      <h3><span class="icon">📰</span> The Newspaper Test</h3>
+      <p><strong>Time:</strong> 20 minutes &nbsp;|&nbsp; <strong>Level:</strong> Secondary and above</p>
+      <p>Ask students to pick a news story from the past few weeks and query an AI tool about it. They should note:</p>
+      <ul>
+        <li>Does the AI know about this event at all?</li>
+        <li>If it responds, how accurate is the information compared to a current news source?</li>
+        <li>Does the AI acknowledge that its information might be outdated?</li>
+      </ul>
+      <p>Discuss as a class: why does this happen? Introduce the concept of the knowledge cutoff. Ask students what they think educators and researchers should do when using AI for time-sensitive topics — and what that means for fact-checking AI outputs.</p>
+    </div>
+  </div>
+
+  <div class="module-nav">
+    <a href="module1.html" class="btn btn-outline">← Module 1</a>
+    <a href="module3.html" class="btn">Module 3: AI &amp; the Tools →</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>AI Literacy for Educators &nbsp;·&nbsp; Module 2 of 7 &nbsp;·&nbsp; <a href="https://github.com">View on GitHub</a></p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

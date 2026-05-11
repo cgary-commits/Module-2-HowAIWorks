@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 6 — The Jagged Frontier | AI Literacy for Educators</title>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="nav-brand" href="../index.html">AI Literacy <span>for Educators</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="module1.html">M1</a></li>
+    <li><a href="module2.html">M2</a></li>
+    <li><a href="module3.html">M3</a></li>
+    <li><a href="module4.html">M4</a></li>
+    <li><a href="module5.html">M5</a></li>
+    <li><a href="module6.html" class="active">M6</a></li>
+    <li><a href="module7.html">M7</a></li>
+    <li><a href="../quiz.html" class="quiz-link">Final Quiz</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="header-inner">
+    <p class="eyebrow">Module 6 of 7</p>
+    <h1>The Jagged<br/><em>Frontier</em></h1>
+    <p class="subtitle">Why AI capabilities are uneven, constantly shifting, and resist any single permanent verdict — and what that means for how educators assess learning.</p>
+  </div>
+</div>
+
+<main>
+
+  <div class="card anim-in">
+    <p class="section-label">Core concept</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">AI capabilities don't follow a neat, predictable pattern — researchers describe this as the <strong>"jagged frontier."</strong> The same tool might write a sophisticated analysis of a novel but completely fumble a simple word problem. It might pass a medical licensing exam but fail to correctly count the words in a sentence. These aren't glitches — this uneven performance is baked into how the technology works.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">For educators, a single verdict — "AI can't write well" or "AI can handle research" — will almost always be wrong within months. <strong>Ongoing assessment is a professional necessity, not a one-time conclusion.</strong></p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">It also changes what we look for in student work. Because AI can produce polished, convincing writing, a well-written final product no longer tells you as much as it once did. The revealing question is: can this student show me how they got here?</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;">This might look like asking for rough drafts or notes, having students explain their choices, or a brief conversation where students talk through their work. The goal isn't to catch students — it's to make the <em>learning</em> visible again, not just the output.</p>
+  </div>
+
+  <div class="card">
+    <p class="section-label">True or false?</p>
+
+    <div class="tf-question" style="margin-bottom:28px;">
+      <p class="tf-statement">Because AI capabilities change so quickly, an educator's assessment of "what AI can do" made in September may well be outdated by the following May.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf6a', 'Correct. This is exactly what the jagged frontier means in practice. AI capabilities shift continuously — new model versions can dramatically change what a tool can and cannot do, sometimes within weeks.', '')">True</button>
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf6a', '', 'This is actually true. The jagged frontier means AI capabilities shift constantly and unpredictably. Educators who treat their assessment as permanent will quickly find themselves working with outdated assumptions.')">False</button>
+      </div>
+      <div class="feedback" id="tf6a"></div>
+    </div>
+
+    <div class="tf-question">
+      <p class="tf-statement">In the age of AI, a polished, well-written essay submission is strong evidence that the student genuinely understood the topic.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf6b', '', 'This is false. Because AI can now produce polished writing, the final product is no longer reliable evidence of learning on its own. Process-based evidence — drafts, notes, discussion — is now more important.')">True</button>
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf6b', 'Correct. The final product tells educators less than it used to because AI can generate convincing written work. What matters more now is evidence of the process — showing how the student got there, not just where they ended up.', '')">False</button>
+      </div>
+      <div class="feedback" id="tf6b"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Multiple choice</p>
+    <div class="mcq-question">
+      <p style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:22px;">Which of the following best describes what the "jagged frontier" means for classroom practice?</p>
+      <div class="options">
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq6', '', 'AI is not consistently excellent — the jagged frontier specifically describes how AI is sometimes surprisingly strong and sometimes surprisingly weak, with no neat pattern.')">
+          <span class="option-letter">A</span>
+          <span class="option-text">AI is consistently excellent at academic tasks, so educators can use it confidently across all subjects.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq6', '', 'AI\'s weaknesses are not stable or predictable — the jagged frontier means they shift continuously, which is exactly why a one-time documented list is not enough.')">
+          <span class="option-letter">B</span>
+          <span class="option-text">AI has clear, stable weaknesses that educators can document once and reference permanently.</span>
+        </button>
+        <button class="option" data-correct="true" onclick="handleMCQ(this, true, 'mcq6', 'This is the practical implication of the jagged frontier. Because AI is unpredictably strong in some areas and weak in others — and those patterns change — educators need an ongoing, curious practice of testing and re-testing rather than a fixed conclusion.', '')">
+          <span class="option-letter">C</span>
+          <span class="option-text">AI capabilities are uneven and shifting, so educators need ongoing assessment rather than a one-time verdict about what AI can or can't do.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq6', '', 'Annual check-ins are not frequent enough given how quickly AI capabilities shift. The jagged frontier requires a more continuous practice of assessment.')">
+          <span class="option-letter">D</span>
+          <span class="option-text">AI improves steadily and predictably, so an annual review of its capabilities is sufficient.</span>
+        </button>
+      </div>
+      <div class="feedback" id="mcq6"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Classroom activity</p>
+    <div class="activity-box">
+      <h3><span class="icon">📋</span> Process Portfolio</h3>
+      <p><strong>Time:</strong> Ongoing across a unit &nbsp;|&nbsp; <strong>Level:</strong> Any age</p>
+      <p>For the next written assignment, ask students to submit a <em>process portfolio</em> alongside their final work. This should include:</p>
+      <ul>
+        <li>Their original notes or brainstorm</li>
+        <li>At least one rough draft showing early thinking</li>
+        <li>A short written or spoken explanation of one decision they made: why did they include this point? Why did they cut that one?</li>
+      </ul>
+      <p>Grade the process as well as the product. Explain to students that this is not about catching AI use — it's about making the thinking visible. Discuss with them: what did they learn that doesn't show up in the final essay? What would be lost if only the final version existed?</p>
+      <p>This builds habits that matter beyond AI — metacognitive awareness, revision as practice, and the ability to articulate reasoning. All of these become more valuable as AI gets better at producing polished surface-level work.</p>
+    </div>
+  </div>
+
+  <div class="module-nav">
+    <a href="module5.html" class="btn btn-outline">← Module 5</a>
+    <a href="module7.html" class="btn">Module 7: AI Bias →</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>AI Literacy for Educators &nbsp;·&nbsp; Module 6 of 7 &nbsp;·&nbsp; <a href="https://github.com">View on GitHub</a></p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

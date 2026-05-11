@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 1 — Machine Learning | AI Literacy for Educators</title>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="nav-brand" href="../index.html">AI Literacy <span>for Educators</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="module1.html" class="active">M1</a></li>
+    <li><a href="module2.html">M2</a></li>
+    <li><a href="module3.html">M3</a></li>
+    <li><a href="module4.html">M4</a></li>
+    <li><a href="module5.html">M5</a></li>
+    <li><a href="module6.html">M6</a></li>
+    <li><a href="module7.html">M7</a></li>
+    <li><a href="../quiz.html" class="quiz-link">Final Quiz</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="header-inner">
+    <p class="eyebrow">Module 1 of 7</p>
+    <h1>Machine Learning vs.<br/><em>Traditional Programming</em></h1>
+    <p class="subtitle">How computers learn from examples rather than following rules someone wrote for them.</p>
+  </div>
+</div>
+
+<main>
+
+  <!-- CONCEPT -->
+  <div class="card anim-in">
+    <p class="section-label">Core concept</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">Traditional programming is like writing a very detailed recipe — you tell the computer exactly what to do at every step. Machine learning is different. Instead of writing all the rules yourself, you show the computer thousands of examples and <strong>let it figure out the patterns on its own.</strong></p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">For instance, rather than manually coding every sign of a spam email, you feed the system thousands of real spam and non-spam emails and let it learn the difference. The computer teaches itself from experience, much like a student does.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;">This is why machine learning can feel almost magical — it can pick up on patterns too subtle or complex for any human to write out as rules.</p>
+  </div>
+
+  <!-- TRUE / FALSE -->
+  <div class="card">
+    <p class="section-label">True or false?</p>
+
+    <div class="tf-question" style="margin-bottom:28px;">
+      <p class="tf-statement">Traditional programming requires you to write an explicit rule for every possible situation the computer might encounter.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf1a', 'Traditional programming does rely on explicitly coded rules for every case — which is why it breaks down quickly when situations become complex or unpredictable.', '')">True</button>
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf1a', '', 'Traditional programming does rely on explicitly coded rules — that\'s the key difference from machine learning, which discovers its own patterns from data.')">False</button>
+      </div>
+      <div class="feedback" id="tf1a"></div>
+    </div>
+
+    <div class="tf-question">
+      <p class="tf-statement">In machine learning, the more examples you show the system, the better it can learn — but only if those examples are good quality.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf1b', 'Exactly right. Volume matters, but quality matters more. Poor examples teach poor patterns — this is the principle behind "garbage in, garbage out."', '')">True</button>
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf1b', '', 'This is actually true. Machine learning does benefit from more examples, but the quality of those examples is critical — flawed data produces flawed learning.')">False</button>
+      </div>
+      <div class="feedback" id="tf1b"></div>
+    </div>
+  </div>
+
+  <!-- MCQ -->
+  <div class="card">
+    <p class="section-label">Multiple choice</p>
+    <div class="mcq-question">
+      <p style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:22px;">A school's IT team wants to build a system that flags inappropriate student emails. Which approach best describes machine learning?</p>
+      <div class="options">
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq1', '', 'Writing every rule by hand is traditional programming. Machine learning instead learns what flagging looks like from examples of past emails.')">
+          <span class="option-letter">A</span>
+          <span class="option-text">The IT team writes a long list of banned words and phrases that the system checks every email against.</span>
+        </button>
+        <button class="option" data-correct="true" onclick="handleMCQ(this, true, 'mcq1', 'This is machine learning — the system builds its own internal understanding of "inappropriate" from the patterns it sees in labelled examples, rather than following hand-written rules.', '')">
+          <span class="option-letter">B</span>
+          <span class="option-text">The IT team feeds the system thousands of past emails already labelled "appropriate" or "inappropriate" and lets it learn the difference.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq1', '', 'Asking students to report emails is a human process, not a machine learning system.')">
+          <span class="option-letter">C</span>
+          <span class="option-text">The IT team asks students to report any emails they find inappropriate, then acts on those reports.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq1', '', 'Setting a character limit is a simple rule — not machine learning, which involves learning patterns from data.')">
+          <span class="option-letter">D</span>
+          <span class="option-text">The IT team sets a maximum character count for emails to reduce the chance of harmful content.</span>
+        </button>
+      </div>
+      <div class="feedback" id="mcq1"></div>
+    </div>
+  </div>
+
+  <!-- CLASSROOM ACTIVITY -->
+  <div class="card">
+    <p class="section-label">Classroom activity</p>
+    <div class="activity-box">
+      <h3><span class="icon">🎓</span> The Sorting Game</h3>
+      <p><strong>Time:</strong> 15–20 minutes &nbsp;|&nbsp; <strong>Level:</strong> Any age</p>
+      <p>Give students a mixed pile of 20 printed cards — half showing images or descriptions of spam emails, half showing normal emails. Without any rules, ask them to sort the pile into two groups: "spam" and "not spam."</p>
+      <p>After they sort, ask:</p>
+      <ul>
+        <li>What patterns did you notice? How did you decide?</li>
+        <li>Could you write down every rule you used?</li>
+        <li>What would happen if spammers changed their tactics slightly?</li>
+      </ul>
+      <p>This mirrors exactly what machine learning does — identifying patterns from examples without being handed a rulebook. Debrief by explaining that AI does the same thing, but with millions of examples instead of 20.</p>
+    </div>
+  </div>
+
+  <!-- NAV -->
+  <div class="module-nav">
+    <a href="../index.html" class="btn btn-outline">← Back to home</a>
+    <a href="module2.html" class="btn">Module 2: Training Data →</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>AI Literacy for Educators &nbsp;·&nbsp; Module 1 of 7 &nbsp;·&nbsp; <a href="https://github.com">View on GitHub</a></p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>

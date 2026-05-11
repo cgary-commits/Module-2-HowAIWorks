@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Module 7 — AI Bias | AI Literacy for Educators</title>
+  <link rel="stylesheet" href="../style.css"/>
+</head>
+<body>
+
+<nav class="navbar">
+  <a class="nav-brand" href="../index.html">AI Literacy <span>for Educators</span></a>
+  <ul class="nav-links">
+    <li><a href="../index.html">Home</a></li>
+    <li><a href="module1.html">M1</a></li>
+    <li><a href="module2.html">M2</a></li>
+    <li><a href="module3.html">M3</a></li>
+    <li><a href="module4.html">M4</a></li>
+    <li><a href="module5.html">M5</a></li>
+    <li><a href="module6.html">M6</a></li>
+    <li><a href="module7.html" class="active">M7</a></li>
+    <li><a href="../quiz.html" class="quiz-link">Final Quiz</a></li>
+  </ul>
+</nav>
+
+<div class="page-header">
+  <div class="header-inner">
+    <p class="eyebrow">Module 7 of 7</p>
+    <h1>AI Bias —<br/><em>Why It Matters</em></h1>
+    <p class="subtitle">Where bias in AI comes from, how it shows up in classrooms, and why it's an opportunity to teach critical thinking — not just a problem to avoid.</p>
+  </div>
+</div>
+
+<main>
+
+  <div class="card anim-in">
+    <p class="section-label">Core concept</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">AI bias means the tool consistently favours certain perspectives, groups, or types of knowledge — often without flagging it. Because AI learned from vast amounts of human-created content, it absorbed the assumptions, gaps, and blind spots in that content too.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">This can show up in subtle ways: whose history gets centred, which languages are handled fluently, whose cultural references are recognised and whose aren't. The AI doesn't flag these imbalances — it reproduces them as if they were neutral facts.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;margin-bottom:14px;">For educators, this matters in two ways. Practically, it means AI outputs — especially on history, culture, or social topics — should be read critically, not taken at face value.</p>
+    <p style="font-size:1rem;color:#333;line-height:1.75;">And as a teaching opportunity, it opens a genuine conversation about how knowledge gets built, what gets left out, and why the tools we use are never fully neutral. That's not a reason to avoid AI — it's a reason to teach with it thoughtfully.</p>
+  </div>
+
+  <div class="card">
+    <p class="section-label">True or false?</p>
+
+    <div class="tf-question" style="margin-bottom:28px;">
+      <p class="tf-statement">AI tools are objective and neutral because they are machines — unlike humans, they have no personal opinions or cultural background to bias their responses.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf7a', '', 'This is false. AI tools are trained on human-generated content — which means they absorb human biases, cultural assumptions, and historical blind spots. The machine doesn\'t have opinions, but its training data reflects the perspectives of those who produced it.')">True</button>
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf7a', 'Correct. AI tools are not neutral — they reflect the biases in their training data. If that data over-represents certain cultural perspectives or under-represents others, those imbalances show up in the AI\'s outputs, often without any signal that this is happening.', '')">False</button>
+      </div>
+      <div class="feedback" id="tf7a"></div>
+    </div>
+
+    <div class="tf-question">
+      <p class="tf-statement">AI bias is only a concern for social studies or history lessons — it is not relevant to subjects like science or maths.</p>
+      <div class="tf-pair">
+        <button class="tf-btn" onclick="handleTF(this, false, 'tf7b', '', 'This is false. AI bias can appear across subjects — in the examples used to explain science concepts, in whose contributions are credited in maths history, in which languages are used in word problems, and in how scientific "consensus" is framed.')">True</button>
+        <button class="tf-btn" data-correct="true" onclick="handleTF(this, true, 'tf7b', 'Correct. Bias can appear across any subject — in who gets credited for scientific discoveries, in the examples used to explain concepts, in which cultural contexts are treated as default. It\'s a cross-curriculum concern, not just a humanities one.', '')">False</button>
+      </div>
+      <div class="feedback" id="tf7b"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Multiple choice</p>
+    <div class="mcq-question">
+      <p style="font-family:'Playfair Display',serif;font-size:1.15rem;font-weight:700;line-height:1.45;color:var(--ink);margin-bottom:22px;">A student uses an AI tool to research significant contributions to mathematics and receives a list that features almost exclusively European male mathematicians. What does this most likely reflect?</p>
+      <div class="options">
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq7', '', 'This is not accurate — mathematicians from many cultures and backgrounds have made significant contributions throughout history. The gap in the AI\'s response reflects its training data, not historical reality.')">
+          <span class="option-letter">A</span>
+          <span class="option-text">European male mathematicians made the most significant contributions, so the AI is simply being accurate.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq7', '', 'This is not a technical error — it is a reflection of bias in the training data, not a malfunction.')">
+          <span class="option-letter">B</span>
+          <span class="option-text">The AI has a technical error that caused it to omit some results.</span>
+        </button>
+        <button class="option" data-correct="true" onclick="handleMCQ(this, true, 'mcq7', 'This reflects training data bias. The AI was trained on text that over-represented certain historical narratives and under-represented others. It reproduces those gaps as if they were objective fact — which is why AI outputs on historical and cultural topics need to be read critically.', '')">
+          <span class="option-letter">C</span>
+          <span class="option-text">The AI's training data over-represented certain historical narratives — so those gaps are reproduced in its output as if they were objective fact.</span>
+        </button>
+        <button class="option" data-correct="false" onclick="handleMCQ(this, false, 'mcq7', '', 'Student intent is not the cause here. The AI\'s output reflects biases in the data it was trained on, regardless of how the question was asked.')">
+          <span class="option-letter">D</span>
+          <span class="option-text">The student intentionally or unintentionally asked a biased question.</span>
+        </button>
+      </div>
+      <div class="feedback" id="mcq7"></div>
+    </div>
+  </div>
+
+  <div class="card">
+    <p class="section-label">Classroom activity</p>
+    <div class="activity-box">
+      <h3><span class="icon">🌍</span> Who's Missing?</h3>
+      <p><strong>Time:</strong> 30–40 minutes &nbsp;|&nbsp; <strong>Level:</strong> Secondary and above</p>
+      <p>Ask students to use an AI tool to generate responses to one of the following prompts (or choose your own subject-specific version):</p>
+      <ul>
+        <li>"List the most important figures in the history of medicine."</li>
+        <li>"Describe the origins of modern democracy."</li>
+        <li>"Who were the key contributors to early computing?"</li>
+      </ul>
+      <p>Students then compare the AI's response against two or three additional sources, asking:</p>
+      <ul>
+        <li>Which voices, cultures, or perspectives appeared in the AI's response?</li>
+        <li>Who was absent? What might explain those gaps?</li>
+        <li>Did the AI present its response as fact or acknowledge uncertainty?</li>
+      </ul>
+      <p>Debrief by discussing how knowledge gets recorded, whose contributions get documented, and how AI reflects — and sometimes amplifies — existing gaps in the historical record. Close by asking: what is our responsibility as educators and students when we use tools that are not neutral?</p>
+    </div>
+  </div>
+
+  <div style="text-align:center; margin-top:40px; padding-top:32px; border-top:1px solid var(--rule);">
+    <p style="font-size:1.05rem; color:var(--ink); margin-bottom:20px;">You've completed all seven modules. Ready to test your full understanding?</p>
+    <a href="../quiz.html" class="btn btn-accent" style="font-size:1rem; padding:14px 36px;">Take the Final Quiz →</a>
+  </div>
+
+  <div class="module-nav">
+    <a href="module6.html" class="btn btn-outline">← Module 6</a>
+    <a href="../index.html" class="btn btn-outline">Back to home</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>AI Literacy for Educators &nbsp;·&nbsp; Module 7 of 7 &nbsp;·&nbsp; <a href="https://github.com">View on GitHub</a></p>
+</footer>
+
+<script src="../script.js"></script>
+</body>
+</html>
